@@ -44,3 +44,6 @@ subprojects/Vulkan-Headers-*/
 **/GPATH
 **/GRTAGS
 **/GTAGS
+
+# clang cache
+.cache
